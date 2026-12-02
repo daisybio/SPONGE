@@ -323,7 +323,9 @@ List, M., Dehghani Amirabad, A., Kostka, D., & Schulz, M. H. (2019). Large-scale
 [doi:10.1093/bioinformatics/btz314](https://doi.org/10.1093/bioinformatics/btz314)
 
 ### SPONGEdb
-Hoffmann, M., Pachl, E., Hartung, M., Stiegler, V., Baumbach, J., Schulz, M. H., & List, M. (2021). SPONGEdb: a pan-cancer resource for competing endogenous RNA interactions. In NAR Cancer (Vol. 3, Issue 1). https://doi.org/10.1093/narcan/zcaa042
+Hoffmann, M., Pachl, E., Hartung, M., Stiegler, V., Baumbach, J., Schulz, M. H., & List, M. (2021). SPONGEdb: a pan-cancer resource for competing endogenous RNA interactions. In NAR Cancer (Vol. 3, Issue 1).
+[doi:10.1093/narcan/zcaa042](https://doi.org/10.1093/narcan/zcaa042)
 
 ### spongEffects
-Boniolo F., Hoffmann, M., Castro M., Shmulevich I., Tercan B., Roggendorf N., Baumbach J., Robertson G., Saur D., Hennighausen L., & List, M. (2022). spongEffects: patient-specific ceRNA sponging effects in cancer biology to identify subtypes and biomarkers  In NAR Cancer (Vol. 4, Issue 2). INSERT DOI ONCE PUBLISHED
+Boniolo F., Hoffmann, M., Castro M., Shmulevich I., Tercan B., Roggendorf N., Baumbach J., Robertson G., Saur D., Hennighausen L., & List, M. (2022). spongEffects: patient-specific ceRNA sponging effects in cancer biology to identify subtypes and biomarkers  In NAR Cancer (Vol. 4, Issue 2).
+[doi:10.1093/bioinformatics/btad276](https://doi.org/10.1093/bioinformatics/btad276)
